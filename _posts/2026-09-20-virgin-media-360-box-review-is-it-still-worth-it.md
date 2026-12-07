@@ -1,7 +1,7 @@
 ---
 title: "Virgin Media 360 Box Review: Is It Still Worth It?"
-excerpt: "Virgin TV 360 launched in 2020 and new bundles now come with the Streaming TV box. What the 360 box does, what it costs to keep, and when to add a stick."
-description: "Virgin TV 360 launched in 2020 and new bundles now come with the Streaming TV box. What the 360 box does, what it costs to keep, and when to add a stick."
+excerpt: "Still have a Virgin TV 360 box? It's supported and records six channels at once, but new bundles get the Streaming TV box. Keep it or add a stick?"
+description: "Still have a Virgin TV 360 box? It's supported and records six channels at once, but new bundles get the Streaming TV box. Keep it or add a stick?"
 last_updated: 2026-11-10
 last_checked: 2026-11-10
 categories:

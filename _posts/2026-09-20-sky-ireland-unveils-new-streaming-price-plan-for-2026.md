@@ -1,7 +1,7 @@
 ---
 title: "Sky Ireland 2026 Price Plan: What Ultimate TV Now Includes"
-excerpt: "Sky's 2026 change was a new Ultimate TV pack with Netflix, Disney+, HBO Max and Hayu in one subscription. What's included and where to check prices."
-description: "Sky's 2026 change was a new Ultimate TV pack with Netflix, Disney+, HBO Max and Hayu in one subscription. What's included and where to check prices."
+excerpt: "Sky's Ultimate TV pack puts Netflix, Disney+, HBO Max and Hayu in one Sky subscription in Ireland. What's included, and where to check Sky's prices."
+description: "Sky's Ultimate TV pack puts Netflix, Disney+, HBO Max and Hayu in one Sky subscription in Ireland. What's included, and where to check Sky's prices."
 last_updated: 2026-11-10
 last_checked: 2026-11-10
 categories:

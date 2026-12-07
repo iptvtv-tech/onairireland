@@ -2,8 +2,8 @@
 title: "World Darts Championship 2026/27: Where to Watch in Ireland"
 excerpt: "The 2026/27 PDC World Darts Championship runs from 11 December to 3 January, live on Sky Sports in Ireland. How to watch with Sky or NOW."
 description: "The 2026/27 PDC World Darts Championship runs from 11 December to 3 January, live on Sky Sports in Ireland. How to watch with Sky or NOW."
-last_updated: 2026-11-10
-last_checked: 2026-11-10
+last_updated: 2026-12-07
+last_checked: 2026-12-07
 categories:
 - Sports-Streaming
 tags:
@@ -46,7 +46,22 @@ The 2026/27 PDC World Darts Championship runs from **Friday 11 December 2026 to 
 
 The PDC confirmed the dates in August ([PDC](https://www.pdc.tv/news/2026/august/06/paddy-power-world-darts-championship-tickets-to-be-allocated-by-ballot-for-the-first-time/)). [Sky Sports](https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time) adds that there are 128 players in the first round, the usual Christmas break runs from 24 to 27 December, and the final is on a Sunday, in the Great Hall, for the first time.
 
-The draw and the day-by-day schedule are published by the PDC closer to the tournament. Our [sport on TV this week](/sport-on-tv/) page lists the week's big events and channels while it's on.
+## Schedule
+
+The draw was made on 30 November and the schedule is now confirmed ([Sky Sports](https://www.skysports.com/darts/news/13618783/world-darts-championship-2027-schedule-and-dates-for-luke-littler-michael-van-gerwen-beau-greaves-matches-confirmed)). Times are Irish time, which is the same as UK time.
+
+- **Sessions:** afternoon sessions start at 12.30pm and evening sessions at 7pm. Friday 11 and Monday 14 December have an evening session only.
+- **Round one:** 11 to 19 December
+- **Round two:** 20 to 23 December
+- **Round three:** 27 to 29 December
+- **Round four:** 29 and 30 December
+- **Quarter-finals:** Friday 1 January
+- **Semi-finals:** Saturday 2 January
+- **Final:** Sunday 3 January
+
+Defending champion Luke Littler opens the tournament against Christian Kist on the evening of Friday 11 December. Ireland's Keane Barry plays Fallon Sherrock on the evening of Friday 18 December.
+
+Our [sport on TV this week](/sport-on-tv/) page lists the week's big events and channels while the championship is on.
 
 ## Who shows it in Ireland
 
@@ -63,7 +78,7 @@ We couldn't find any Irish free-to-air channel with live coverage of the 2026/27
 {% assign now_sports = site.data.prices | where: "plan", "Sports" | first %}
 NOW's **Sports** membership streams all 12 Sky Sports channels plus Sky Sports+, with no contract, and NOW lists the World Darts Championship among its Sky Sports events. It's {% include euro.html amount=now_sports.monthly %} a month on standard pricing (checked {{ now_sports.checked | date: "%-d %B %Y" }}). NOW also sells a 24-hour day pass, which may suit you if you only want the final. Offers change often, so check [NOW's Sky Sports page](https://www.nowtv.com/ie/membership/sports/watch-sky-sports) for the current price before you sign up. Our [Sky Stream vs NOW guide](/streaming-services/sky-stream-vs-now-ireland/) compares the two routes.
 
-Sources: [PDC: World Championship tickets and dates](https://www.pdc.tv/news/2026/august/06/paddy-power-world-darts-championship-tickets-to-be-allocated-by-ballot-for-the-first-time/) (checked 10 November 2026) · [Sky Sports: 2026/27 dates confirmed](https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time) (checked 10 November 2026) · [PDC: where to watch](https://www.pdc.tv/news/2026/june/11/where-to-watch-the-2026-betvictor-world-cup-of-darts/) (checked 10 November 2026) · [Sky Sports: home of darts until 2030](https://www.skysports.com/darts/news/12288/13302934/sky-sports-to-remain-home-of-darts-until-2030-after-deal-with-pdc-extended-following-unprecedented-success) (checked 10 November 2026) · [NOW: Sky Sports membership](https://www.nowtv.com/ie/membership/sports/watch-sky-sports) (checked 10 November 2026)
+Sources: [Sky Sports: 2027 schedule and dates](https://www.skysports.com/darts/news/13618783/world-darts-championship-2027-schedule-and-dates-for-luke-littler-michael-van-gerwen-beau-greaves-matches-confirmed) (checked 7 December 2026) · [PDC: World Championship tickets and dates](https://www.pdc.tv/news/2026/august/06/paddy-power-world-darts-championship-tickets-to-be-allocated-by-ballot-for-the-first-time/) (checked 10 November 2026) · [Sky Sports: 2026/27 dates confirmed](https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time) (checked 10 November 2026) · [PDC: where to watch](https://www.pdc.tv/news/2026/june/11/where-to-watch-the-2026-betvictor-world-cup-of-darts/) (checked 10 November 2026) · [Sky Sports: home of darts until 2030](https://www.skysports.com/darts/news/12288/13302934/sky-sports-to-remain-home-of-darts-until-2030-after-deal-with-pdc-extended-following-unprecedented-success) (checked 10 November 2026) · [NOW: Sky Sports membership](https://www.nowtv.com/ie/membership/sports/watch-sky-sports) (checked 10 November 2026)
 
 {% include faq-section.html %}
 

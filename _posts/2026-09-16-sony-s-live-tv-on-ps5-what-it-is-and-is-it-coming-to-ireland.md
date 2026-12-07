@@ -1,9 +1,9 @@
 ---
-noindex: true # almost no search demand; kept for readers and links (10 Nov 2026)
-sitemap: false
-title: "Sony's Live TV on PS5: What It Is, and Is It Coming to Ireland?"
-excerpt: "Sony's free Live TV app for PS5 has launched in the US with over 100 channels. Irish owners can't get it yet. Here's what we know."
-description: "Sony's free Live TV app for PS5 has launched in the US with over 100 channels. Irish owners can't get it yet. Here's what we know."
+title: "Live TV on PS5: Is Sony's Free TV App in Ireland?"
+excerpt: "Live TV on PS5 is Sony's free, ad-supported channel app. It's only in the US and Canada, with nothing announced for Ireland."
+description: "Live TV on PS5 is Sony's free, ad-supported channel app. It's only in the US and Canada so far, with nothing announced for Ireland."
+last_updated: 2026-12-07
+last_checked: 2026-12-07
 categories:
   - News
 tags:
@@ -18,63 +18,47 @@ seo:
   type: Article
 toc: true
 draft_generated: true
-affiliate_links: true
+affiliate_links: false
 faqs:
-  - question: "Can I access Sony's Live TV app on my PS5 in Ireland right now?"
-    answer: "No, it's currently limited to the US, with no confirmed date for Ireland or wider Europe."
-  - question: "Is the Live TV app free?"
-    answer: "Yes, it's a free, ad-supported service, meaning you'll see commercial breaks instead of paying a subscription."
-  - question: "How many channels does it offer?"
-    answer: "Reports indicate more than 100 live channels at launch, though the exact lineup may vary and hasn't been independently verified for this piece."
-  - question: "What can Irish viewers use instead for free live TV?"
-    answer: "Free Irish apps like RTÉ Player, Virgin Media Play and TG4 Player are already available. UK apps such as BBC iPlayer and ITVX only work in the UK."
+  - question: "Can I get Live TV on PS5 in Ireland?"
+    answer: "No. Sony launched it in the US on 31 August 2026 and in Canada in late September 2026. It hasn't announced a date for Ireland, the UK or the rest of Europe."
+  - question: "Is Live TV on PS5 free?"
+    answer: "Yes. It's free and ad-supported, so there's no subscription, but you watch adverts."
+  - question: "What do you need to use it?"
+    answer: "A PS5 and an adult PlayStation account in a country where the service is available. You sign in with your PlayStation account."
+  - question: "What free TV apps can I use on a PS5 in Ireland?"
+    answer: "Check the PlayStation Store on your console for the Irish TV players. On a smart TV or streaming stick, RTÉ Player, Virgin Media Play and TG4 Player are all free."
 ---
 
 {% include last-updated.html %}
 
-{% include affiliate-disclosure.html %}
-
 {% include share-buttons.html %}
 
-## What Is Sony's New Live TV App?
+No, Live TV on PS5 isn't available in Ireland. Sony launched it in the US on 31 August 2026 and in Canada at the end of September, and it hasn't announced plans for Ireland, the UK or the rest of Europe.
 
-Sony Pictures Television switched on a new **Live TV** app for PS5 consoles on August 31 2026. It's a free, ad-supported streaming service (often called FAST, for "free ad-supported streaming television") that bundles together more than 100 live channels directly on the console's home screen.
+## What Live TV on PS5 is
 
-Think along the lines of Pluto TV or Samsung TV Plus, but built natively into the PlayStation ecosystem. There's no subscription fee, no sign-up wall for basic access — you just launch the app and start flicking through live channels, much like traditional TV, except delivered over the internet rather than an aerial or satellite dish.
+Live TV on PS5 is a free, ad-supported service from Sony Pictures Television. It puts live channels and on-demand films and shows in the PS5's Media tab, covering films, TV, anime, sport and news. Sony said it would launch with more than 100 live channels in the US.
 
-The channel lineup reportedly spans news, sport, movies, comedy and lifestyle content, pulling from Sony's own library as well as third-party partners. Because it's ad-supported, you'll see commercial breaks rather than a subscription price tag, which is the trade-off with any FAST service.
+There's no subscription: you pay by watching adverts, like other free ad-supported TV services such as Samsung TV Plus. To use it you need an adult PlayStation account in a country where it's available, and you sign in with that account.
 
-### Why This Matters for Console Owners
+## Is it coming to Ireland?
 
-PS5 has slowly become less of a "just for games" box and more of a genuine living room hub. Apps like this push it further into competition with dedicated streaming devices. If you're used to a [Fire TV Stick](/devices/best-streaming-devices-ireland/) or a Chromecast for your streaming needs, a built-in live TV option on a console you already own is a neat bit of added value — assuming it eventually lands where you live.
+Sony hasn't said. Its launch announcement named only the US, said it was "looking to expand the experience to Canada" and would "continue to explore additional regions". Canada followed about a month later.
 
-It's also part of a broader trend of free ad-supported TV growing rapidly, as viewers look for live-style content without stacking up yet another paid subscription.
+Live channels are licensed country by country, so even if Sony expands further, Ireland may not be in the first wave. We'll update this page if Sony announces a date for Ireland.
 
-## Is It Available in Ireland?
+## Free TV you can watch in Ireland now
 
-Not yet, and there's no confirmed date for when — or even if — it will be.
+The Irish broadcasters' own players are free and legal:
 
-At launch, Sony's Live TV app is **US-only**. Reporting around the rollout suggests Canada is next in line, but nothing has been confirmed for Ireland, the UK, or Europe more broadly. Streaming rights for live channels are typically negotiated territory by territory, so even when Sony does expand, Irish availability isn't guaranteed to follow quickly — or at all, since local ad markets and licensing rules dictate a lot of this behind the scenes.
+- **RTÉ Player** has RTÉ's channels live and a catch-up library.
+- **Virgin Media Play** has Virgin Media One, Two, Three and Four live and on demand.
+- **TG4 Player** has TG4 live and its catch-up library.
 
-If you're an Irish PS5 owner, checking your console's home screen or app store won't currently turn up this Live TV app. If it does eventually arrive here, we'd expect it to be flagged clearly within the PlayStation store rather than appearing quietly.
+Our guide to [free Irish streaming apps](/streaming-services/5-free-irish-streaming-apps-worth-knowing/) covers where each one works. UK apps such as BBC iPlayer and ITVX only work in the UK; [RTÉ Player vs BBC iPlayer](/streaming-services/rte-player-vs-bbc-iplayer-what-can-you-actually-access-in-ireland/) explains the legal ways to watch BBC channels here.
 
-## What Irish Viewers Can Actually Use Right Now
-
-While we wait to see if Sony brings this to Ireland, there's no shortage of **legitimate** ways to get free or low-cost live TV here already.
-
-RTÉ Player remains the obvious starting point for Irish content, and it's genuinely free. Virgin Media Play and TG4's own player are also worth having installed if you haven't already. UK apps such as BBC iPlayer and ITVX only work in the UK; see [RTÉ Player vs BBC iPlayer](/streaming-services/rte-player-vs-bbc-iplayer-what-can-you-actually-access-in-ireland/) for legal ways to watch BBC channels here.
-
-If your issue is less about apps and more about your actual reception — say, patchy signal for Saorview or aerial-based channels feeding into a smart TV setup — a {% include product-link.html id="tv-aerial-signal-booster" text="TV aerial signal booster" %} can make a noticeable difference before you even get to the streaming side of things.
-
-### Getting the Most from Your Existing Streaming Setup
-
-For households without a PS5, a simple streaming device is still the easiest route into free ad-supported TV. Fire TV Stick, Fire TV Cube, Roku and Chromecast all support various FAST services already, and they're widely available in Ireland through retailers.
-
-If you're already on Fire TV and find yourself constantly hunting for the remote, a spare {% include product-link.html id="fire-tv-remote" text="Fire TV remote" %} is a handy backup rather than tearing the couch apart every evening.
-
-## The Bottom Line
-
-Sony's Live TV app is a solid step for PS5 owners in the US, offering a free way to access live channels without adding another subscription. But for now, it's firmly a US (and soon Canada) feature. Irish PS5 owners will need to keep relying on existing apps and services, and we'll update this piece if Sony confirms any European rollout plans.
+Sources: [PlayStation Blog: Live TV on PS5 launch](https://blog.playstation.com/?p=422354) · [PlayStation Canada: Live TV on PS5](https://www.playstation.com/en-ca/live-tv-on-ps5/)
 
 **Related guides:** [Is Peacock Ever Coming to Ireland?](/news/is-peacock-ever-coming-to-ireland/) · [Free Irish Streaming Apps Worth Knowing](/streaming-services/5-free-irish-streaming-apps-worth-knowing/)
 

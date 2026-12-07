@@ -1,12 +1,13 @@
 ---
 title: "RTÉ Player Not Working on Smart TV? Fixes to Try"
-excerpt: "RTÉ Player not loading, buffering or asking you to sign in again? Fixes for smart TVs, streaming sticks, phones and tablets, in the order to try them."
-description: "RTÉ Player not loading, buffering or asking you to sign in again? Fixes for smart TVs, streaming sticks, phones and tablets, in the order to try them."
+excerpt: "RTÉ Player not loading on your Samsung, LG or Fire TV? Eight fixes in the order to try them, from a quick restart to buffering and sign-in problems."
+description: "RTÉ Player not loading on your Samsung, LG or Fire TV? Eight fixes in the order to try them, from a quick restart to buffering and sign-in problems."
 categories:
 - Troubleshooting
 redirect_from:
 - /troubleshooting/rte-player-not-working-common-problems-and-where-to-get-help/
-last_updated: 2026-11-10
+last_updated: 2026-12-07
+last_checked: 2026-12-07
 tags:
 - troubleshooting
 header:
@@ -55,7 +56,7 @@ If RTÉ Player buffers on one device but works on another in the same house, the
 
 ## 3. Update the app
 
-An out-of-date app is one of the most common reasons RTÉ Player won't open or keeps crashing. Check your TV's app store (Samsung's Smart Hub, LG's Content Store, the Google Play Store on Android and Google TV, or the Amazon Appstore on Fire TV) or your phone's app store for an update. Install it, then restart.
+An out-of-date app is one of the most common reasons RTÉ Player won't open or keeps crashing. Check your TV's app store (Samsung's Smart Hub, LG's Content Store, the Google Play Store on Android and Google TV, the Amazon Appstore on Fire TV, or the App Store on Apple TV) or your phone's app store for an update. Install it, then restart.
 
 ## 4. Fix buffering and poor picture
 

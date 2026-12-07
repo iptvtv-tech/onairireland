@@ -2,8 +2,8 @@
 title: "Roku in Ireland: Worth Buying, and Does It Have RTÉ Player?"
 redirect_from:
   - /devices/roku-vs-fire-tv-stick-which-should-you-buy/
-excerpt: "Roku has RTÉ Player, Virgin Media Play, NOW and Netflix in Ireland. TG4 Player isn't confirmed. Which apps it runs and how it compares with Fire TV."
-description: "Roku has RTÉ Player, Virgin Media Play, NOW and Netflix in Ireland. TG4 Player isn't confirmed. Which apps it runs and how it compares with Fire TV."
+excerpt: "Does Roku work in Ireland? Yes: RTÉ Player, Virgin Media Play, NOW and Netflix all run on it. Which Roku to buy and how it compares with Fire TV."
+description: "Does Roku work in Ireland? Yes: RTÉ Player, Virgin Media Play, NOW and Netflix all run on it. Which Roku to buy and how it compares with Fire TV."
 categories:
   - Devices
 tags:

@@ -2,8 +2,8 @@
 title: "Virgin Media TV Ireland: Core vs Loaded TV Explained"
 redirect_from:
   - /streaming-services/virgin-media-tv-ireland-essential-vs-mix-vs-max-compared/
-excerpt: "Virgin Media Ireland's TV packs are Core TV (35+ channels) and Loaded TV (100+), sold only with its broadband. Not Essential, Mix or Max. How they differ."
-description: "Virgin Media Ireland's TV packs are Core TV (35+ channels) and Loaded TV (100+), sold only with its broadband. Not Essential, Mix or Max. How they differ."
+excerpt: "Looking for Virgin Media Essential, Mix or Max? Virgin's TV packs in Ireland are Core TV (35+ channels) and Loaded TV (100+), both with broadband."
+description: "Looking for Virgin Media Essential, Mix or Max? Virgin's TV packs in Ireland are Core TV (35+ channels) and Loaded TV (100+), both with broadband."
 last_updated: 2026-11-10
 last_checked: 2026-11-10
 categories:
