@@ -37,17 +37,17 @@
 # whose "Verify prices" check is red.
 # Re-check or remove an offer before its show_until date.
 
-- id: now-entertainment-6-months-nov-2026
+- id: now-entertainment-6-months-dec-2026
   service: NOW
   plan: Entertainment
-  offer_monthly: 3.99
+  offer_monthly: 5.99
   months: 6
-  terms: Black Friday offer. 6-month minimum term, new NOW Entertainment, Cinema and Boost customers only
-  show_until: 2026-12-15
-  checked: 2026-11-24
+  terms: 6-month minimum term, new NOW Entertainment, Cinema and Boost customers only
+  show_until: 2026-12-28
+  checked: 2026-12-07
   source: NOW Ireland
   url: https://www.nowtv.com/ie/membership
-  evidence: "Black Friday offer Entertainment Save 55% when you join for 6 months. [...] €8.99€3.99 a month 6-month minimum term."
+  evidence: "Entertainment Save 33% when you join for 6 months. [...] €8.99€5.99 a month 6-month minimum term."
 
 - id: now-entertainment-hbo-max-6-months-nov-2026
   service: NOW
