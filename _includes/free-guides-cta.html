@@ -1,0 +1,13 @@
+{%- comment -%}
+  Free-guides CTA shown at the foot of every blog post (from _layouts/single.html),
+  to grow the newsletter list. Links to /free-guides/, where the signup form is.
+  Styles are inline so the box needs no stylesheet change.
+  Hidden if site.newsletter_enabled is false, or on a post with free_guides_cta: false.
+{%- endcomment -%}
+{%- if site.newsletter_enabled and page.free_guides_cta != false %}
+<div class="post-guides-cta" style="margin:1.5rem 0;padding:1rem 1.2rem;background:#f0f9ff;border-left:4px solid #0284c7;border-radius:0 8px 8px 0;">
+  <p style="margin:0 0 0.3rem;font-weight:700;font-size:1.05rem;">Get our 3 free guides</p>
+  <p style="margin:0 0 0.75rem;font-size:0.95rem;">The Irish Streaming Starter Guide, the GAA streaming guide and the streaming device guide, as free PDFs by email. Legal services only, in plain English.</p>
+  <a href="/free-guides/" style="display:inline-block;padding:0.55rem 1.1rem;background:#0284c7;color:#fff;font-weight:700;border-radius:6px;text-decoration:none;">Get the free guides</a>
+</div>
+{%- endif %}
