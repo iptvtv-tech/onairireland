@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       week_start:
-        description: "First day of the week to cover (YYYY-MM-DD). Leave blank for next Friday."
+        description: "First day of the week to cover (YYYY-MM-DD). Leave blank for next Friday (this Friday if run on a Friday or Saturday)."
         required: false
         default: ""
 

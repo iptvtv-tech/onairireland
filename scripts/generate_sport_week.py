@@ -18,7 +18,7 @@ fixture lists and club announcements. Needs the ANTHROPIC_API_KEY repo secret (a
 post workflow).
 
 Usage:
-    python scripts/generate_sport_week.py              # week starting next Friday
+    python scripts/generate_sport_week.py              # week starting next Friday (this Friday if run on a Friday or Saturday)
     python scripts/generate_sport_week.py 2026-10-02   # week starting on that date
 """
 import datetime as dt
@@ -75,8 +75,13 @@ def week_range(argv):
         start = dt.date.fromisoformat(argv[1])
     else:
         today = dt.date.today()
-        days_to_friday = (4 - today.weekday()) % 7 or 7
-        start = today + dt.timedelta(days=days_to_friday)
+        if today.weekday() in (4, 5):
+            # Friday or Saturday: GitHub started Thursday's scheduled run late
+            # (on 4 Dec 2026 it ran 23 hours late). Cover the week that began
+            # this Friday, not the one after it.
+            start = today - dt.timedelta(days=today.weekday() - 4)
+        else:
+            start = today + dt.timedelta(days=(4 - today.weekday()) % 7)
     return start, start + dt.timedelta(days=6)
 
 
