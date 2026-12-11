@@ -4,101 +4,213 @@
 # Leave events empty to show the "coming soon" message.
 week_start: 2026-12-11
 week_end: 2026-12-17
-generated: 2026-12-04
+generated: 2026-12-11
 events:
+- date: 2026-12-11
+  time: '16:30'
+  sport: Football
+  event: 2027 FIFA Women's World Cup draw, Rio de Janeiro (Republic of Ireland are in the draw)
+  competition: FIFA Women's World Cup 2027 Final Draw
+  watch: RTÉ2 and RTÉ Player
+  free: true
+  source: https://www.rte.ie/sport/soccer/2026/1210/1602476-2027-fifa-womens-world-cup-draw-all-you-need-to-know/
 - date: 2026-12-11
   time: '19:00'
   sport: Other
-  event: World Darts Championship opening night, first round at Alexandra Palace (runs to 3 January)
-  competition: PDC World Darts Championship
-  watch: Sky Sports Main Event and Sky Sports F1 (also NOW)
+  event: PDC World Darts Championship, opening night at Alexandra Palace (Irish players Mickey Mansell, Keane Barry and William O'Connor are in the first-round draw)
+  competition: World Championship
+  watch: Sky Sports F1 (Sky Sports; also on NOW)
   free: false
-  source: https://www.skysports.com/watch/darts-on-sky
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-11
   time: '23:00'
   sport: Boxing
-  event: Tyson Fury v Anthony Joshua (Principality Stadium, Cardiff). Netflix main card starts at 23:00 on Friday 11 Dec; prelims on Netflix's TikTok from 20:00.
-  competition: Fury v Joshua
+  event: Tyson Fury v Anthony Joshua (main card from 23:00; the main event falls in the early hours of Saturday)
+  competition: Fury v Joshua, Principality Stadium, Cardiff
   watch: Netflix
   free: false
-  source: https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix
+  source: https://www.netflix.com/tudum/articles/tyson-fury-vs-anthony-joshua-faq
+- date: 2026-12-12
+  time: '12:45'
+  sport: Racing
+  event: Cheltenham and Doncaster (12:45 to 16:00)
+  competition: Cheltenham & Doncaster
+  watch: UTV
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-12
   time: '13:00'
   sport: Rugby
-  event: Ulster v Bayonne (Affidea Stadium)
-  competition: EPCR Challenge Cup
+  event: Ulster v Bayonne
+  competition: Challenge Cup
   watch: Premier Sports 2
   free: false
-  source: https://premiersportsireland.com/
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2026-12-12
+  time: '15:00'
+  sport: GAA
+  event: Boardsmill v Tuam Cortoon (intermediate final)
+  competition: All-Ireland Women's Club Finals
+  watch: TG4
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-12
   time: '15:00'
   sport: Football
-  event: Liverpool v Leeds United (Premier Sports' exclusive Saturday game; coverage from 14:30)
+  event: Liverpool v Leeds
   competition: Premier League
   watch: Premier Sports 1
   free: false
-  source: https://premiersportsireland.com/
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2026-12-12
+  time: '17:15'
+  sport: GAA
+  event: Donaghmoyne v Kilmacud Crokes (senior club ladies football decider)
+  competition: All-Ireland Women's Club Finals
+  watch: TG4
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-12
   time: '17:30'
   sport: Rugby
-  event: Leinster v Sale Sharks (Laya Arena)
-  competition: Investec Champions Cup
-  watch: Premier Sports
+  event: Leinster v Sale
+  competition: Champions Cup
+  watch: Premier Sports 1
   free: false
-  source: https://www.rugbyworld.com/rugby-fixtures/champions-cup-fixtures
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-12
   time: '17:30'
   sport: Football
-  event: Manchester City v Chelsea
+  event: Man City v Chelsea
   competition: Premier League
-  watch: Sky Sports (also NOW)
+  watch: Sky Sports Football (also on NOW)
   free: false
-  source: https://www.skysports.com/football/news/13600880/premier-league-fixtures-on-sky-sports-arsenal-vs-man-utd-north-london-derby-and-man-city-vs-chelsea-live-in-december
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-12
   time: '20:00'
   sport: Rugby
-  event: Bristol Bears v Munster (Ashton Gate)
-  competition: Investec Champions Cup
+  event: Bristol v Munster
+  competition: Champions Cup
   watch: Premier Sports 1
   free: false
-  source: https://premiersportsireland.com/
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2026-12-12
+  time: TBC
+  sport: Boxing
+  event: Dmitry Bivol v Callum Smith, world light-heavyweight titles (main-event ring walk expected around 19:30; DAZN coverage start time is reported differently by different sources)
+  competition: Bivol v Smith, Ekaterinburg
+  watch: DAZN
+  free: false
+  source: https://www.maxboxing.com/news/bivol-v-smith-tonight
+- date: 2026-12-13
+  time: '11:15'
+  sport: Athletics
+  event: European Cross Country Championships, Belgrade (RTÉ 2 coverage 11:15 to 13:00)
+  competition: European Cross Country
+  watch: RTÉ 2
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-13
   time: '11:30'
   sport: Football
-  event: Lazio v Roma (Rome derby)
-  competition: Serie A
+  event: Lazio v Roma
+  competition: Serie A Enilive
   watch: DAZN
   free: false
   source: https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata
 - date: 2026-12-13
   time: '13:00'
   sport: Rugby
-  event: Exeter Chiefs v Connacht (Sandy Park)
-  competition: Investec Champions Cup
-  watch: Premier Sports
+  event: Exeter v Connacht
+  competition: Champions Cup
+  watch: Premier Sports 1
   free: false
-  source: https://www.rugbyworld.com/rugby-fixtures/champions-cup-fixtures
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2026-12-13
+  time: '13:50'
+  sport: GAA
+  event: Boherlahan-Dualla v Clonkill, intermediate final (coverage from 13:50)
+  competition: AIB All-Ireland Intermediate Club Camogie Championship
+  watch: RTÉ Player
+  free: true
+  source: https://rte.ie/sport/football/2026/1208/1602101-dublin-calls-on-gaa-to-not-lose-sight-of-urban-issues
 - date: 2026-12-13
   time: '14:00'
   sport: Football
-  event: Arsenal v AFC Bournemouth
+  event: Arsenal v Bournemouth
   competition: Premier League
-  watch: Sky Sports (also NOW)
+  watch: Sky Sports Main Event (also on NOW)
   free: false
-  source: https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2026-12-13
+  time: '15:00'
+  sport: Football
+  event: Hibernian v Rangers
+  competition: Scottish League Cup Final
+  watch: Premier Sports 1
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2026-12-13
+  time: '16:15'
+  sport: GAA
+  event: Dunloy v Sarsfields
+  competition: All-Ireland Club Senior Final (camogie)
+  watch: RTÉ 2
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-13
   time: '19:00'
   sport: Football
-  event: Crystal Palace v Manchester United
+  event: Crystal Palace v Man Utd
   competition: Premier League
-  watch: TNT Sports (also NOW)
+  watch: TNT Sports 1 (also on NOW Sports Extra)
   free: false
-  source: https://www.tntsports.co.uk/football/premier-league/2026-2027/chelsea-liverpool-crystal-palace-manchester-united-aston-villa-leeds-december_sto23347137/story.shtml
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
 - date: 2026-12-13
   time: '19:45'
   sport: Football
   event: Napoli v AC Milan
-  competition: Serie A
+  competition: Serie A Enilive
   watch: DAZN
   free: false
   source: https://www.legaseriea.it/serie-a/news/anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata
+- date: 2026-12-13
+  time: '20:00'
+  sport: Football
+  event: Real Madrid v Osasuna
+  competition: La Liga
+  watch: Premier Sports 1
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/06/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2026-12-15
+  time: '20:00'
+  sport: Football
+  event: Man City v Bradford City
+  competition: Carabao Cup quarter-final
+  watch: Sky Sports Main Event and Sky Sports Football (also on NOW)
+  free: false
+  source: https://www.skysports.com/watch/football-on-sky/competitions/carabao-cup
+- date: 2026-12-16
+  time: '19:00'
+  sport: Other
+  event: PDC World Darts Championship first-round evening session, including Luke Humphries v Owen Bates
+  competition: World Championship
+  watch: Sky Sports (also on NOW)
+  free: false
+  source: https://www.skysports.com/darts/news/13618783/world-darts-championship-2027-schedule-and-dates-for-luke-littler-michael-van-gerwen-beau-greaves-matches-confirmed
+- date: 2026-12-16
+  time: '20:00'
+  sport: Football
+  event: Liverpool v Bournemouth
+  competition: Carabao Cup quarter-final
+  watch: Sky Sports Main Event and Sky Sports Football (also on NOW)
+  free: false
+  source: https://www.skysports.com/watch/football-on-sky/competitions/carabao-cup
+- date: 2026-12-17
+  time: '20:00'
+  sport: Football
+  event: Fleetwood Town v Everton
+  competition: Carabao Cup quarter-final
+  watch: Sky Sports Main Event (also on NOW)
+  free: false
+  source: https://www.skysports.com/watch/football-on-sky/competitions/carabao-cup
