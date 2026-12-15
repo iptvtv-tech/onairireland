@@ -106,6 +106,24 @@ def _footer(post_url, has_prices):
     return "\n".join(lines)
 
 
+# Tags on onairireland.ie links in Short descriptions, so visits from YouTube
+# show up in GoatCounter (Referrers shows the source, Campaigns the campaign)
+# and in GA4, the same way as the X and WhatsApp tags in generate_social.py.
+SHORTS_TRACKING = "utm_source=youtube&utm_campaign=shorts"
+_SITE_LINK = re.compile(r"https://(?:www\.)?onairireland\.ie/[^\s?#]*(?:\?[^\s#]*)?")
+
+
+def tag_site_links(text):
+    """Add the Shorts tracking tags to every onairireland.ie link that doesn't have them."""
+    def _tag(m):
+        url = m.group(0).rstrip(".,;:!)")
+        tail = m.group(0)[len(url):]
+        if "utm_source=" in url:
+            return m.group(0)
+        return f"{url}{'&' if '?' in url else '?'}{SHORTS_TRACKING}{tail}"
+    return _SITE_LINK.sub(_tag, text)
+
+
 def _strip_front_matter(text):
     m = re.match(r"---\n.*?\n---\n", text, re.S)
     return text[m.end():] if m else text
@@ -132,7 +150,7 @@ def generate_short_spec(title, body, script, post_url, post_rel):
             last = ["the answer must be one YAML mapping with scenes, end_vo and youtube"]
             continue
         desc = str(spec["youtube"].get("description", "")).rstrip()
-        spec["youtube"]["description"] = desc + "\n\n" + _footer(post_url, "€" in desc) + "\n"
+        spec["youtube"]["description"] = tag_site_links(desc + "\n\n" + _footer(post_url, "€" in desc)) + "\n"
         spec = {"post": post_rel, "post_url": post_url, **spec}
         last = short_spec.problems(spec)
         if not last:

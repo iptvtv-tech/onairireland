@@ -2,8 +2,8 @@
 title: "Where to Watch Premier League Football in Ireland 2026/27"
 excerpt: "Premier League games in Ireland are on Sky Sports, TNT Sports and Premier Sports, which has an exclusive Saturday 3pm match. How to get each, including on NOW."
 description: "Premier League games in Ireland are on Sky Sports, TNT Sports and Premier Sports, which has an exclusive Saturday 3pm match. How to get each, including on NOW."
-last_updated: 2026-11-17
-last_checked: 2026-11-10
+last_updated: 2026-12-15
+last_checked: 2026-12-15
 categories:
   - Sports-Streaming
 tags:
@@ -44,7 +44,11 @@ This post runs through the main legal options available to Irish viewers.
 
 ### The Main Broadcast Rights Holders
 
-Premier League rights for the Republic of Ireland are shared between **Sky Sports**, **TNT Sports** (formerly BT Sport) and **Premier Sports**, under a deal running from 2025/26 to 2030/31. Sky shows most live games, TNT Sports has a smaller package, and Premier Sports has an exclusive Saturday 3pm game every round, which is only shown in Ireland.
+Premier League rights for the Republic of Ireland are shared between **Sky Sports**, **TNT Sports** (formerly BT Sport) and **Premier Sports**, under a deal running from 2025/26 to 2030/31:
+
+- **Sky Sports** shows most live games. Sky Ireland's Premier League page says it now has 215 live matches a season, up from 128, which is 80% of all televised games, including every Sunday 2pm kick-off and Monday Night Football.
+- **TNT Sports** has a smaller package. In the Premier League's TV listings its games are mostly the Saturday 12.30pm kick-offs.
+- **Premier Sports** shows an exclusive live game every Saturday of every round, which is only shown in Ireland. Premier Sports Ireland says coverage starts at 2.30pm on Premier Sports 1, ahead of the 3pm kick-off.
 
 Exact fixture allocations change from season to season based on rights negotiations, so it's worth double-checking the broadcaster's own fixture list at the start of each campaign rather than assuming last year's pattern still applies. For this week's games, see [sport on TV this week](/sport-on-tv/).
 
@@ -52,7 +56,7 @@ Exact fixture allocations change from season to season based on rights negotiati
 
 ### Christmas and New Year games on TV
 
-The Premier League announced its festive fixtures and TV picks on 19 October. These are the games it lists for Sky Sports and TNT Sports in the UK from St Stephen's Day to 3 January (Irish time is the same as UK time):
+The Premier League announced its festive fixtures and TV picks on 19 October. These are the games it lists for Sky Sports and TNT Sports in the UK from St Stephen's Day to 7 January (Irish time is the same as UK time):
 
 | Date | Kick-off | Match | UK channel |
 |---|---|---|---|
@@ -72,8 +76,13 @@ The Premier League announced its festive fixtures and TV picks on 19 October. Th
 | Sat 2 Jan | 5.30pm | Bournemouth v Aston Villa | Sky Sports |
 | Sun 3 Jan | 2pm | Chelsea v Newcastle | Sky Sports |
 | Sun 3 Jan | 4.30pm | Man City v Spurs | Sky Sports |
+| Tue 5 Jan | 7.30pm | Arsenal v Brentford, Brighton v Bournemouth, Everton v Aston Villa, Nott'm Forest v Hull | Sky Sports |
+| Tue 5 Jan | 8.15pm | Sunderland v Liverpool | Sky Sports |
+| Wed 6 Jan | 7.30pm | Crystal Palace v Chelsea, Fulham v Spurs, Ipswich v Coventry | Sky Sports |
+| Wed 6 Jan | 8.15pm | Leeds v Man City | Sky Sports |
+| Thu 7 Jan | 8pm | Man Utd v Newcastle | Sky Sports |
 
-Both Saturdays (26 December and 2 January) also have 3pm kick-offs. Premier Sports shows one of each Saturday's games live in Ireland, but it hadn't named its picks for those two days when we checked.
+Both Saturdays (26 December and 2 January) also have 3pm kick-offs, and Premier Sports shows one of each Saturday's games live in Ireland. On St Stephen's Day its game is **Spurs v Bournemouth** (3pm, coverage from 2.30pm on Premier Sports 1). It hadn't named its 2 January game when we checked on 15 December.
 
 The Premier League's announcement lists the UK channels. Sky Sports and TNT Sports are the Premier League's broadcasters in Ireland too, but none of the official pages we checked says Irish viewers get exactly the same games. Times can also change. So check before kick-off:
 
@@ -82,8 +91,6 @@ The Premier League's announcement lists the UK channels. Sky Sports and TNT Spor
 - **NOW:** the [Sports and Sports Extra memberships](https://www.nowtv.com/ie/membership/sports) show which channels each one includes; the NOW app lists what's on.
 - **The Premier League:** its [Watch Live page](https://www.premierleague.com/en/watch-live) shows TV schedules for your location.
 - **Our weekly list:** [sport on TV this week](/sport-on-tv/) is updated every Thursday with the week's big games and where to watch them in Ireland.
-
-Source: [Premier League festive fixtures](https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/).
 
 ### Streaming Without a Traditional Contract
 
@@ -115,6 +122,8 @@ This way you'll know in advance which subscription (or combination of subscripti
 Between Sky Sports, TNT Sports and Premier Sports, every live Premier League game shown in Ireland is covered through fully legal channels.
 
 **Related guides:** [Where to Watch the UEFA Champions League Legally in Ireland](/sports-streaming/where-to-watch-the-uefa-champions-league-legally-in-ireland/) · [Where to watch GAA in Ireland](/streaming-services/where-to-watch-gaa-legally-ireland/)
+
+Sources: [Sky Ireland: Watch the Premier League on Sky Sports](https://www.sky.com/ie/tv/sports/football/premier-league) (checked 15 December 2026) · [Premier Sports Ireland: UK football](https://premiersportsireland.com/uk-football/) and [schedule](https://premiersportsireland.com/) (checked 15 December 2026) · [Premier League: festive fixtures and TV picks](https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/) (19 October 2026) · [Premier League: January fixture amendments](https://www.premierleague.com/en/news/4764482/fixture-amendments-for-premier-league-matches-in-january-and-early-february) (19 November 2026) · [NOW Sports memberships](https://www.nowtv.com/ie/membership/sports)
 
 {% include faq-section.html %}
 

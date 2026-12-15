@@ -6,8 +6,8 @@ categories:
 - Troubleshooting
 redirect_from:
 - /troubleshooting/rte-player-not-working-common-problems-and-where-to-get-help/
-last_updated: 2026-12-07
-last_checked: 2026-12-07
+last_updated: 2026-12-14
+last_checked: 2026-12-14
 tags:
 - troubleshooting
 header:
@@ -52,7 +52,7 @@ If that doesn't help, restart the device itself. Switch a smart TV or streaming 
 
 Load a website or another app on the same Wi-Fi. If that's slow too, the problem is your connection, not RTÉ Player.
 
-If RTÉ Player buffers on one device but works on another in the same house, the problem is that device or how far it is from the router.
+RTÉ recommends a connection of at least 5 Mbps. If RTÉ Player buffers on one device but works on another in the same house, the problem is that device or how far it is from the router.
 
 ## 3. Update the app
 
@@ -79,11 +79,13 @@ You need a free RTÉ account to sign in to RTÉ Player.
 
 ## 6. RTÉ Player isn't in your TV's app store
 
+RTÉ lists selected LG, Samsung, Vestel and Android TVs as supported, along with Roku, Apple TV, Amazon Firestick, NOW, Sky Stream, Sky Glass, Sky Q and Vodafone TV. RTÉ also says some older smart TVs no longer get software updates, so they can't run the latest RTÉ Player app.
+
 App lists depend on the device model, its software version and the country the app store is set to. Check that the TV's or streaming stick's region is set to Ireland, and that its software is up to date. If the app still isn't listed for your model, use a streaming stick that carries it (our {% include device-guide-link.html %} compares the ones sold in Ireland), or watch on a phone, tablet or computer instead.
 
 ## 7. "This programme isn't available"
 
-Not everything shown on RTÉ television is on RTÉ Player, and some programmes are only there for a limited time after broadcast because of rights agreements. Sport and imported series are the most common examples. If a programme is missing, that's usually the reason rather than a fault with the app.
+Not everything shown on RTÉ television is on RTÉ Player, and some programmes are only there for a limited time after broadcast because of rights agreements. RTÉ also says some programmes may not be available on smart TVs in particular because of licensing, even when they play on a phone or computer. Sport and imported series are the most common examples. If a programme is missing, that's usually the reason rather than a fault with the app.
 
 ## 8. Reinstall the app
 
@@ -91,9 +93,9 @@ If nothing else works, delete RTÉ Player and install it again from the app stor
 
 ## Still not working?
 
-Check RTÉ's own channels for an outage, since a problem at RTÉ's end affects everyone at once. To report a fault, use the help and contact options in the RTÉ Player app or on the RTÉ Player website.
+Check RTÉ's own channels for an outage, since a problem at RTÉ's end affects everyone at once. To report a fault, contact RTÉ Player support through the help options in the app or on the RTÉ Player website. For a smart TV problem, RTÉ asks for your TV's model number, so have it ready.
 
-Sources: [About your RTÉ Account](https://www.rte.ie/id/about) · [RTÉ Player on the App Store](https://apps.apple.com/ie/app/rt%C3%A9-player/id484129073)
+Sources: [RTÉ Player FAQ](https://www.rte.ie/player/en_IE/profile/faq) (checked 14 December 2026) · [About your RTÉ Account](https://www.rte.ie/id/about) · [RTÉ Player on the App Store](https://apps.apple.com/ie/app/rt%C3%A9-player/id484129073)
 
 **Other fixes:** [TG4 Player not working](/troubleshooting/tg4-player-not-working-fixes-and-where-to-get-help/) · [Virgin Media Play not working](/troubleshooting/virgin-media-player-login-issues-explained/) · [Setting up RTÉ Player on Fire TV](/installation-guides/how-to-set-up-rte-player-fire-tv/)
 

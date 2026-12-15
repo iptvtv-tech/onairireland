@@ -64,7 +64,7 @@ If an app you rely on isn't confirmed for the 2026 sticks, search for it in the 
 
 1. Plug the stick into a free HDMI port on your TV. The 2026 HD and 4K sticks take power from the TV's USB port; the 4K Max uses its mains adaptor.
 2. Follow the on-screen steps to connect to Wi-Fi and sign in with your Amazon account.
-3. Install your apps from the Amazon Appstore. For RTÉ Player, see [how to set up RTÉ Player on Fire TV]({% post_url 2026-09-04-how-to-set-up-rte-player-fire-tv %}).
+3. Install your apps from the Amazon Appstore. For RTÉ Player, see [how to set up RTÉ Player on Fire TV]({% post_url 2026-09-04-how-to-set-up-rte-player-fire-tv %}). If it won't load or keeps freezing, see [RTÉ Player not working: fixes to try]({% post_url 2026-10-05-rte-player-not-working-on-smart-tv-common-fixes %}).
 
 If live sport buffers, the steadiest fix is a wired connection with an {% include product-link.html id="fire-tv-ethernet-adapter" text="Ethernet adapter for Fire TV" %}; check it lists your stick as compatible. See [why is my streaming app buffering?]({% post_url 2026-09-11-why-is-my-streaming-app-buffering-common-fixes %})
 

@@ -2,7 +2,7 @@
 title: "Legal Streaming Services in Ireland: The Full 2026 Guide"
 excerpt: "Every major legal streaming service in Ireland, what it costs and what you get, from free RTÉ Player to Netflix, NOW and live sport."
 description: "Every legal streaming service in Ireland for 2026: free apps, Netflix, Disney+, NOW, HBO Max, sport and what each one costs."
-last_updated: 2026-11-27
+last_updated: 2026-12-15
 last_checked: 2026-10-07
 categories:
   - Streaming-Services
@@ -50,7 +50,7 @@ faqs:
 
 **The short answer:** most Irish households can cover everything they watch with the three free Irish apps ([RTÉ Player](/reviews/rt-player-app-review-what-s-good-and-what-s-missing/), [Virgin Media Play](/streaming-services/is-virgin-media-play-free-in-ireland/) and TG4 Player) plus one or two paid services — usually Netflix, Disney+ or NOW. Live sport is where costs climb, so decide what sport you actually follow before you sign up for anything.
 
-This guide covers every major licensed streaming service available in Ireland in 2026, what each costs, and who it suits. Prices were checked in October 2026; providers change them often, so always confirm on the provider's own site before paying.
+This guide covers every major licensed streaming service available in Ireland in 2026, what each costs, and who it suits. Prices come from our [streaming prices tracker](/streaming-prices/), which shows the date each one was last checked on the provider's own Irish page. Providers change them often, so always confirm on the provider's own site before paying.
 
 **Jump to:** [streaming prices tracker](/streaming-prices/) · [cost calculator](/streaming-cost-calculator/) · [GAA](/gaa/) · [rugby](/rugby/) · [devices](/devices/) · [free Irish apps](/streaming-services/5-free-irish-streaming-apps-worth-knowing/)
 
@@ -73,7 +73,7 @@ Virgin Media Play replaced the older Virgin Media Player app in 2024, so if you 
 
 ## Paid streaming services and prices
 
-These are the standard monthly prices in Ireland as of October 2026. Several services run introductory offers for new customers.
+These are the standard monthly prices in Ireland from our price tracker. Several services run introductory offers for new customers.
 
 Prices change often. Our [streaming prices tracker](/streaming-prices/) lists every plan with the date we last checked it on the provider's own Irish page.
 
@@ -83,9 +83,9 @@ Prices change often. Our [streaming prices tracker](/streaming-prices/) lists ev
 | --- | --- | --- |
 | **Netflix** | Basic {% include euro.html amount=nf_b.monthly %} · Standard {% include euro.html amount=nf_s.monthly %} · Premium {% include euro.html amount=nf_p.monthly %} | The biggest general library; no ad tier in Ireland until 1 March 2027 ([Irish Times](https://www.irishtimes.com/media/2026/09/24/ads-coming-to-netflix-in-ireland-next-march-company-confirms/)) |
 | **Disney+** | From {% include euro.html amount=dp_a.monthly %} (Standard with Ads) · Standard {% include euro.html amount=dp_s.monthly %} · Premium {% include euro.html amount=dp_p.monthly %} | Families, Marvel, Star Wars, Pixar |
-| **Prime Video** | €6.99 | Good value, especially if you already shop on Amazon |
+| **Prime Video** | See [Prime Video Ireland](https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root) for the current price | Good value, especially if you already shop on Amazon |
 | **Apple TV** | {% include euro.html amount=atv.monthly %} | Apple originals like *Slow Horses* and *Severance* |
-| **Paramount+** | From €5.99 (Basic with Ads); see [Paramount+ Ireland](https://www.paramountplus.com/ie/) for the other plans | US drama and comedy on a budget |
+| **Paramount+** | See [Paramount+ Ireland](https://www.paramountplus.com/ie/) for the current plans and prices | US drama and comedy on a budget |
 | **NOW Entertainment** | {% include euro.html amount=now_e.monthly %} ({% include euro.html amount=now_eh.monthly %} with HBO Max Basic with Ads) | Sky Originals and HBO series without a Sky contract |
 | **NOW Cinema** | {% include euro.html amount=now_c.monthly %} | New film releases |
 | **HBO Max** | From {% include euro.html amount=hbo_a.monthly %} (Standard with Ads) · Standard {% include euro.html amount=hbo_s.monthly %} · Premium {% include euro.html amount=hbo_p.monthly %}; also included with Sky Ultimate TV and NOW | HBO, Warner Bros. and DC in one app |
@@ -100,7 +100,7 @@ If you want live channels, sport and on-demand in one bill, the pay-TV providers
 
 - **Sky** — Sky Stream works over Wi-Fi with no satellite dish. See [Sky Stream vs NOW](/streaming-services/sky-stream-vs-now-ireland/).
 - **Virgin Media TV** — sold only with Virgin broadband as Core TV and Loaded TV, now on the Streaming TV box. See [Virgin Media TV: Core vs Loaded TV](/streaming-services/virgin-media-tv-ireland-core-vs-loaded-tv-explained/).
-- **eir** — eir TV bundles TV with broadband (from €14.99 a month with broadband). See [eir TV explained](/streaming-services/eir-vision-explained-is-bundling-tv-with-broadband-worth-it/).
+- **eir** — eir TV bundles TV with broadband; check eir's own site for the current price. See [eir TV explained](/streaming-services/eir-vision-explained-is-bundling-tv-with-broadband-worth-it/).
 
 Pay-TV prices depend heavily on your broadband bundle and any current offers, so compare the total monthly bill rather than the TV part alone.
 
@@ -111,7 +111,7 @@ Sport is split across several services, so the cheapest route depends on what yo
 | Sport | Where to watch legally |
 | --- | --- |
 | **GAA** | RTÉ (35 live championship games in 2026) and TG4 (free); **GAA+** for 40 exclusive games — the 2026 Season Pass cost €95, or €15 per match |
-| **Premier League football** | Sky Sports (most games), TNT Sports, and Premier Sports, which has an exclusive Saturday 3pm game every round in Ireland. On NOW: Sports (Sky Sports, {% include euro.html amount=now_sports.monthly %} a month) plus Sports Extra (TNT and Premier Sports, {% include euro.html amount=now_extra.monthly %}), or both for {% include euro.html amount=now_extra.saver_both %} a month on the 12-month Sports Saver |
+| **Premier League football** | Sky Sports (most games: 215 a season, every Sunday 2pm kick-off), TNT Sports, and Premier Sports, which has an exclusive Saturday 3pm game every round in Ireland. On NOW: Sports (Sky Sports, {% include euro.html amount=now_sports.monthly %} a month) plus Sports Extra (TNT and Premier Sports, {% include euro.html amount=now_extra.monthly %}), or both for {% include euro.html amount=now_extra.saver_both %} a month on the 12-month Sports Saver |
 | **Champions League football** | Free games on RTÉ (Wednesdays) and Virgin Media until 2027; Premier Sports has first pick of Tuesday games. From 2027–28 Virgin drops out: RTÉ keeps free Wednesday games and the final, Premier Sports keeps Tuesdays and Sky Sports gets the rest |
 | **Rugby** | Six Nations free on RTÉ and Virgin Media; Ireland's November internationals free on Virgin Media; URC free on TG4 (selected games) and every Irish province match on Premier Sports; Champions Cup on Premier Sports |
 | **Formula 1** | Sky Sports only (exclusive in Ireland until 2034), or NOW with no contract |
@@ -146,7 +146,7 @@ See our [best streaming devices for Irish homes](/devices/best-streaming-devices
 
 To see what your mix would cost a month and a year, try the [streaming cost calculator](/streaming-cost-calculator/). Not sure how many services you actually need? Read [how many streaming subscriptions Irish households really need](/news/how-many-streaming-subscriptions-do-irish-households-really-need/), or take our [quick streaming quiz](/quiz/).
 
-Sources: [Netflix price rise (Irish Times)](https://www.irishtimes.com/business/2026/09/10/netflixs-standard-plan-to-cost-over-10-more/) · [Disney+ Ireland](https://www.disneyplus.com/en-ie) · [Prime Video Ireland](https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root) · [Apple TV Ireland](https://www.apple.com/ie/apple-tv/) · [HBO Max Ireland](https://www.hbomax.com/ie/en) · [NOW memberships](https://www.nowtv.com/ie/membership) · [NOW Sports and Sports Extra](https://www.nowtv.com/ie/membership/sports) · [Paramount+ Ireland](https://www.paramountplus.com/ie/) · [Premier League broadcasters in Ireland 2025–31](https://www.premierleague.com/en/news/3703577) · [GAA+ 2026 Season Pass](https://www.gaa.ie/article/gaa-launches-2026-season-pass) · [Champions League rights (The42)](https://www.the42.ie/champions-league-tv-rights-2-7028206-Apr2026/) · [Champions League on RTÉ 2027–31](https://about.rte.ie/2026/05/01/rte-secures-uefa-champions-league-rights-from-2027-2031/) · [URC broadcasters (IRFU)](https://www.irishrugby.ie/2025/04/17/tg4-become-exclusive-free-to-air-broadcaster-of-bkt-united-rugby-championship-in-ireland) · [RTÉ GAA 2026 (Irish Times)](https://www.irishtimes.com/sport/2026/04/07/gaa-rte-to-televise-35-live-championship-games-this-season/) · [Six Nations free-to-air coverage (RTÉ)](https://about.rte.ie/2026/01/24/rte-and-virgin-media-television-kick-off-comprehensive-free-to-air-coverage-of-the-2026-six-nations-championship/) · [TV licences (Citizens Information)](https://www.citizensinformation.ie/en/consumer/phone-internet-tv-and-postal-services/tv-licences/) · [HBO Max UK & Ireland launch (WBD)](https://press.wbd.com/us/media-release/hbo-max-launch-uk-ireland-thursday-march-26) · [Virgin Media Play launch](https://www.virginmedia.ie/about-us/press/2024/virgin-media-television-announce-brand-new-streaming-service/)
+Sources: [Netflix price rise (Irish Times)](https://www.irishtimes.com/business/2026/09/10/netflixs-standard-plan-to-cost-over-10-more/) · [Disney+ Ireland](https://www.disneyplus.com/en-ie) · [Prime Video Ireland](https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root) · [Apple TV Ireland](https://www.apple.com/ie/apple-tv/) · [HBO Max Ireland](https://www.hbomax.com/ie/en) · [NOW memberships](https://www.nowtv.com/ie/membership) · [NOW Sports and Sports Extra](https://www.nowtv.com/ie/membership/sports) · [Paramount+ Ireland](https://www.paramountplus.com/ie/) · [Premier League broadcasters in Ireland 2025–31](https://www.premierleague.com/en/news/3703577) · [Sky Ireland: Premier League](https://www.sky.com/ie/tv/sports/football/premier-league) (checked 15 December 2026) · [GAA+ 2026 Season Pass](https://www.gaa.ie/article/gaa-launches-2026-season-pass) · [Champions League rights (The42)](https://www.the42.ie/champions-league-tv-rights-2-7028206-Apr2026/) · [Champions League on RTÉ 2027–31](https://about.rte.ie/2026/05/01/rte-secures-uefa-champions-league-rights-from-2027-2031/) · [URC broadcasters (IRFU)](https://www.irishrugby.ie/2025/04/17/tg4-become-exclusive-free-to-air-broadcaster-of-bkt-united-rugby-championship-in-ireland) · [RTÉ GAA 2026 (Irish Times)](https://www.irishtimes.com/sport/2026/04/07/gaa-rte-to-televise-35-live-championship-games-this-season/) · [Six Nations free-to-air coverage (RTÉ)](https://about.rte.ie/2026/01/24/rte-and-virgin-media-television-kick-off-comprehensive-free-to-air-coverage-of-the-2026-six-nations-championship/) · [TV licences (Citizens Information)](https://www.citizensinformation.ie/en/consumer/phone-internet-tv-and-postal-services/tv-licences/) · [HBO Max UK & Ireland launch (WBD)](https://press.wbd.com/us/media-release/hbo-max-launch-uk-ireland-thursday-march-26) · [Virgin Media Play launch](https://www.virginmedia.ie/about-us/press/2024/virgin-media-television-announce-brand-new-streaming-service/)
 
 {% include product-showcase.html category="Streaming Services" title="Complete Your Setup" %}
 

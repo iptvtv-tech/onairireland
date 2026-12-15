@@ -19,13 +19,13 @@ seo:
   type: Article
 toc: true
 affiliate_links: true
-last_updated: 2026-11-10
-last_checked: 2026-11-10
+last_updated: 2026-12-14
+last_checked: 2026-12-14
 faqs:
   - question: "Which Fire TV models can I get RTÉ Player on?"
-    answer: "Fire TV devices running Fire OS, such as the Fire TV Stick 4K Max (2nd gen) and Fire TV Stick 4K Plus, use the Amazon Appstore, where RTÉ Player is listed. The Fire TV Stick 4K (2026), Fire TV Stick HD (2026) and Fire TV Stick 4K Select run Vega OS, and it wasn't confirmed at the time of writing whether RTÉ Player is available on them."
+    answer: "RTÉ lists 'Amazon Firestick' as supported without naming models. Fire OS models such as the Fire TV Stick 4K Max (2nd gen) and Fire TV Stick 4K Plus use the Amazon Appstore, where RTÉ Player is listed. Of the newer Vega OS sticks, amazon.ie's listing for the Fire TV Stick 4K (2026) names RTÉ Player; the Fire TV Stick HD (2026) listing doesn't, so search the Appstore on that one."
   - question: "Why can't I find RTÉ Player when I search?"
-    answer: "Try searching 'RTE' as well as 'RTÉ Player', and check your Fire TV is up to date. If it still doesn't appear, check whether your model runs Vega OS, where the app isn't confirmed."
+    answer: "Try searching 'RTE' as well as 'RTÉ Player', and check your Fire TV is up to date. If it still doesn't appear, check whether your model runs Vega OS, where fewer apps are available."
   - question: "Why does RTÉ Player say a programme isn't available?"
     answer: "RTÉ's app listing says some programmes may not be available because of rights restrictions, and catch-up programmes stay for up to 21 days after broadcast."
 ---
@@ -45,7 +45,7 @@ Amazon's Fire TV devices now run one of two systems, according to [Amazon's deve
 - **Fire OS** (apps from the Amazon Appstore, where RTÉ Player is listed): includes the Fire TV Stick 4K Max (2nd gen, 2023), the Fire TV Stick 4K (2nd gen, 2023) and the Fire TV Stick 4K Plus (2025), all on Fire OS 8, plus older sticks and the Fire TV Cube.
 - **Vega OS** (a newer system with fewer apps): the Fire TV Stick 4K (3rd gen, 2026), the Fire TV Stick HD (2026) and the Fire TV Stick 4K Select (2025).
 
-At the time of writing (November 2026), we couldn't confirm on RTÉ's or Amazon's own pages whether RTÉ Player is available on the Vega OS sticks. If you have one, try the steps below. If you're buying a stick for RTÉ Player, a Fire OS model such as the {% include product-link.html id="fire-tv-stick-4k-max-review" text="Fire TV Stick 4K Max" %} is the safer choice.
+RTÉ's FAQ lists "Amazon Firestick" as a supported device without naming models. Of the Vega OS sticks, amazon.ie's listing for the Fire TV Stick 4K (2026) names RTÉ Player among its apps, but the Fire TV Stick HD (2026) listing doesn't. If you have an HD or 4K Select stick, try the steps below and search the Appstore. If you're buying a stick for RTÉ Player, a Fire OS model such as the {% include product-link.html id="fire-tv-stick-4k-max-review" text="Fire TV Stick 4K Max" %} is the safer choice.
 
 To see which model you have, go to **Settings** > **My Fire TV** (or **Devices & Software** on some models) > **About**.
 
@@ -79,7 +79,7 @@ If it buffers, the Wi-Fi is usually the cause rather than the app. A wired conne
 
 {% include product-showcase.html products="fire-tv-stick-4k-max-review,fire-tv-ethernet-adapter" %}
 
-Sources: [Amazon: Fire OS overview](https://developer.amazon.com/docs/fire-tv/fire-os-overview.html) (checked 10 November 2026) · Amazon Fire TV help: "Download Apps on Your Fire TV" (checked 10 November 2026) · Amazon Fire TV help: "How to Fix Apps Not Working or Crashing on Your Fire TV Device" (checked 10 November 2026) · [RTÉ Player on the App Store](https://apps.apple.com/ie/app/rt%C3%A9-player/id484129073) (checked 10 November 2026)
+Sources: [RTÉ Player FAQ](https://www.rte.ie/player/en_IE/profile/faq) (checked 14 December 2026) · amazon.ie listings for the Fire TV Stick 4K and Fire TV Stick HD, newest gen (checked 27 November 2026) · [Amazon: Fire OS overview](https://developer.amazon.com/docs/fire-tv/fire-os-overview.html) (checked 10 November 2026) · Amazon Fire TV help: "Download Apps on Your Fire TV" (checked 10 November 2026) · Amazon Fire TV help: "How to Fix Apps Not Working or Crashing on Your Fire TV Device" (checked 10 November 2026) · [RTÉ Player on the App Store](https://apps.apple.com/ie/app/rt%C3%A9-player/id484129073) (checked 10 November 2026)
 
 {% include faq-section.html %}
 

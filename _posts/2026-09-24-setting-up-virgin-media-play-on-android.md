@@ -2,8 +2,8 @@
 title: "Setting Up Virgin Media Play on Android"
 excerpt: "Install Virgin Media Play from Google Play, register a free account with your email and start watching. No Virgin Media package needed. Steps and fixes."
 description: "Install Virgin Media Play from Google Play, register a free account with your email and start watching. No Virgin Media package needed. Steps and fixes."
-last_updated: 2026-11-10
-last_checked: 2026-11-10
+last_updated: 2026-12-15
+last_checked: 2026-12-15
 categories:
 - Installation-Guides
 tags:
@@ -66,6 +66,12 @@ Streaming on mobile data uses your allowance, so watch on Wi-Fi if your plan is 
 
 Virgin Media Television's FAQ and the Google Play listing don't mention casting from a phone, so don't rely on it. The app itself is also listed for smart TVs, and Virgin Media Television lists the Virgin Media and Sky platforms. It's also on Roku and Apple TV. On an Android TV or Google TV set, search for Virgin Media Play in the TV's own Google Play Store. For a Samsung TV, see [setting up Virgin Media Play on a Samsung smart TV](/installation-guides/how-to-set-up-virgin-media-player-on-a-samsung-smart-tv/).
 
+## Virgin Media Play on Fire TV
+
+Virgin Media Television's FAQ doesn't list Amazon Fire TV. It names computers, Android and iOS phones and tablets, the Virgin Media and Sky platforms, and NOW. Fire TV runs its own app store rather than Google Play, and the 2026 Fire TV Stick HD and 4K only install apps from the Amazon Appstore.
+
+So before you rely on a Fire TV Stick for Virgin Media Play, search for **Virgin Media Play** in the Amazon Appstore on the stick, or on amazon.ie, and check it lists your model. If it isn't there, watch on a device Virgin Media Television does list, such as a phone, a computer or NOW. Our [Fire TV guide](/fire-tv/) covers which Irish apps are confirmed on each stick.
+
 ## If something goes wrong
 
 - **Video won't play:** update the app and your phone's software. Virgin Media Television says to make sure you're on the latest version of both.
@@ -77,7 +83,7 @@ Our [Virgin Media Play troubleshooting guide](/troubleshooting/virgin-media-play
 
 **More on Virgin Media Play:** [Is it free?](/streaming-services/is-virgin-media-play-free-in-ireland/) · [Virgin Media Play vs RTÉ Player](/streaming-services/virgin-media-play-vs-rt-player-free-irish-streaming-compared/)
 
-Sources: [Virgin Media Play FAQ](https://www.virginmediatelevision.ie/player-faq) (checked 10 November 2026) · [Virgin Media Play on Google Play](https://play.google.com/store/apps/details?id=com.axonista.threeplayer) (checked 10 November 2026)
+Sources: [Virgin Media Play FAQ](https://www.virginmediatelevision.ie/player-faq) (checked 15 December 2026) · [Virgin Media Play on Google Play](https://play.google.com/store/apps/details?id=com.axonista.threeplayer) (checked 10 November 2026)
 
 {% include faq-section.html %}
 
