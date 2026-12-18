@@ -43,56 +43,56 @@
   offer_monthly: 5.99
   months: 6
   terms: 6-month minimum term, new NOW Entertainment, Cinema and Boost customers only
-  show_until: 2026-12-28
-  checked: 2026-12-07
+  show_until: 2027-01-08
+  checked: 2026-12-18
   source: NOW Ireland
   url: https://www.nowtv.com/ie/membership
   evidence: "Entertainment Save 33% when you join for 6 months. [...] €8.99€5.99 a month 6-month minimum term."
 
-- id: now-entertainment-hbo-max-6-months-nov-2026
+- id: now-entertainment-hbo-max-6-months-dec-2026
   service: NOW
   plan: Entertainment & HBO Max
   offer_monthly: 7.99
   months: 6
-  terms: 6-month minimum term, new customers only
-  show_until: 2026-12-15
-  checked: 2026-11-24
+  terms: 6-month minimum term, new NOW Entertainment & HBO Max, Cinema and Boost customers only
+  show_until: 2027-01-08
+  checked: 2026-12-18
   source: NOW Ireland
   url: https://www.nowtv.com/ie/membership
   evidence: "Entertainment & HBO Max Save 33% when you join for 6 months. [...] €11.99€7.99 a month 6-month minimum term."
 
-- id: disney-plus-standard-with-ads-6-months-nov-2026
+- id: disney-plus-standard-with-ads-6-months-dec-2026
   service: Disney+
   plan: Standard with Ads
   offer_monthly: 7.99
   months: 6
   terms: 6-month saver plan with a 6-month minimum term, then the regular monthly price. 18+
-  show_until: 2026-12-15
-  checked: 2026-11-24
+  show_until: 2027-01-08
+  checked: 2026-12-18
   source: Disney+ Ireland
   url: https://www.disneyplus.com/en-ie
   evidence: "Standard with Ads From €7.99/mo Save 16% for 6 months, then €8.99/mo"
 
-- id: disney-plus-standard-6-months-nov-2026
+- id: disney-plus-standard-6-months-dec-2026
   service: Disney+
   plan: Standard
   offer_monthly: 9.99
   months: 6
   terms: 6-month saver plan with a 6-month minimum term, then the regular monthly price. 18+
-  show_until: 2026-12-15
-  checked: 2026-11-24
+  show_until: 2027-01-08
+  checked: 2026-12-18
   source: Disney+ Ireland
   url: https://www.disneyplus.com/en-ie
   evidence: "Standard From €9.99/mo Save 20% for 6 months, then €11.99/mo"
 
-- id: disney-plus-premium-6-months-nov-2026
+- id: disney-plus-premium-6-months-dec-2026
   service: Disney+
   plan: Premium
   offer_monthly: 11.99
   months: 6
   terms: 6-month saver plan with a 6-month minimum term, then the regular monthly price. 18+
-  show_until: 2026-12-15
-  checked: 2026-11-24
+  show_until: 2027-01-08
+  checked: 2026-12-18
   source: Disney+ Ireland
   url: https://www.disneyplus.com/en-ie
   evidence: "Premium From €11.99/mo Save 26% for 6 months, then €15.99/mo"

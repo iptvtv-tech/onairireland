@@ -3,7 +3,7 @@ title: "Is DAZN Available in Ireland? Prices and Plans"
 excerpt: "Yes. DAZN sells two plans in Ireland, with boxing and every Serie A game. What Standard and Ultimate cost, what's included and how to sign up."
 description: "Yes. DAZN sells two plans in Ireland, with boxing and every Serie A game. What Standard and Ultimate cost, what's included and how to sign up."
 last_updated: 2026-11-16
-last_checked: 2026-11-16
+last_checked: 2026-12-18
 categories:
   - Sports-Streaming
 tags:
@@ -47,7 +47,7 @@ faqs:
 | Standard (12 months) | {% include euro.html amount=dazn_std.monthly %} a month, or {% include euro.html amount=dazn_std.yearly %} upfront | 12-month minimum |
 | Ultimate (12 months) | {% include euro.html amount=dazn_ult.monthly %} a month, or {% include euro.html amount=dazn_ult.yearly %} upfront | 12-month minimum |
 
-DAZN only shows its Irish prices during sign-up, so we checked them there on 16 November 2026. Paying for a year upfront works out cheaper than paying monthly on either plan. Every streaming price we track is in the [streaming price tracker](/streaming-prices/).
+DAZN only shows its Irish prices during sign-up, so we checked them there on 18 December 2026. Paying for a year upfront works out cheaper than paying monthly on either plan. Every streaming price we track is in the [streaming price tracker](/streaming-prices/).
 
 ## What each DAZN plan includes
 
@@ -85,7 +85,7 @@ For other live football in Ireland, see [where to watch the Champions League](/s
 
 If your TV doesn't have the app, a streaming stick is the simplest fix. See [the best streaming devices in Ireland](/devices/best-streaming-devices-ireland/).
 
-Sources: {% include product-link.html id="dazn" text="DAZN Ireland" %}: plans, content and supported devices; prices from DAZN's Irish sign-up pages, checked 16 November 2026 · {% include product-link.html id="dazn" text="DAZN help: plans and pricing" to="https://www.dazn.com/en-IE/help/articles/16184063399709-DAZN-plans-and-pricing" %}: contracts and screens, checked 16 November 2026 · {% include product-link.html id="dazn" text="DAZN: how to watch Serie A in the UK and Ireland" to="https://www.dazn.com/en-IE/news/soccer/serie-a-watch-in-uk-ireland-on-dazn/12b9k1cfyat9710b0eu33mtrdb" %}: 2026/27, checked 16 November 2026
+Sources: {% include product-link.html id="dazn" text="DAZN Ireland" %}: plans, content and supported devices; prices from DAZN's Irish sign-up pages, checked 18 December 2026 · {% include product-link.html id="dazn" text="DAZN help: plans and pricing" to="https://www.dazn.com/en-IE/help/articles/16184063399709-DAZN-plans-and-pricing" %}: contracts and screens, checked 16 November 2026 · {% include product-link.html id="dazn" text="DAZN: how to watch Serie A in the UK and Ireland" to="https://www.dazn.com/en-IE/news/soccer/serie-a-watch-in-uk-ireland-on-dazn/12b9k1cfyat9710b0eu33mtrdb" %}: 2026/27, checked 16 November 2026
 
 {% include faq-section.html %}
 

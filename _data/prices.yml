@@ -51,7 +51,7 @@
   plan: Standard with Ads
   monthly: 8.99
   note: New customers often get an introductory price for 6 months
-  checked: 2026-10-21
+  checked: 2026-12-18
   source: Disney+
   url: https://www.disneyplus.com/en-ie
   group: general
@@ -59,7 +59,7 @@
   plan: Standard
   monthly: 11.99
   yearly: 119.90
-  checked: 2026-10-21
+  checked: 2026-12-18
   source: Disney+
   url: https://www.disneyplus.com/en-ie
   group: general
@@ -67,7 +67,7 @@
   plan: Premium
   monthly: 15.99
   yearly: 159.90
-  checked: 2026-10-21
+  checked: 2026-12-18
   source: Disney+
   url: https://www.disneyplus.com/en-ie
   group: general
@@ -84,21 +84,21 @@
 - service: HBO Max
   plan: Standard with Ads
   monthly: 6.99
-  checked: 2026-10-21
+  checked: 2026-12-18
   source: HBO Max
   url: https://www.hbomax.com/ie/en
   group: film-tv
 - service: HBO Max
   plan: Standard
   monthly: 10.99
-  checked: 2026-10-21
+  checked: 2026-12-18
   source: HBO Max
   url: https://www.hbomax.com/ie/en
   group: film-tv
 - service: HBO Max
   plan: Premium
   monthly: 15.99
-  checked: 2026-10-21
+  checked: 2026-12-18
   source: HBO Max
   url: https://www.hbomax.com/ie/en
   group: film-tv
@@ -116,7 +116,7 @@
   plan: Entertainment
   monthly: 8.99
   note: Intro offers often available on a 6-month term
-  checked: 2026-10-07
+  checked: 2026-12-18
   source: NOW
   url: https://www.nowtv.com/ie/membership
   group: film-tv
@@ -125,7 +125,7 @@
   plan: Entertainment & HBO Max
   monthly: 11.99
   note: Includes HBO Max Basic with Ads
-  checked: 2026-10-07
+  checked: 2026-12-18
   source: NOW
   url: https://www.nowtv.com/ie/membership
   group: film-tv
@@ -173,7 +173,7 @@
   plan: Standard (Flex)
   monthly: 25.99
   note: Rolling monthly, cancel anytime. Pay-per-view events cost extra
-  checked: 2026-11-16
+  checked: 2026-12-18
   source: DAZN (prices shown at sign-up)
   url: https://www.dazn.com/en-IE/welcome
   group: sport
@@ -183,7 +183,7 @@
   monthly: 15.99
   yearly: 119.99
   note: 12-month contract, paid monthly or €119.99 upfront. Pay-per-view events cost extra
-  checked: 2026-11-16
+  checked: 2026-12-18
   source: DAZN (prices shown at sign-up)
   url: https://www.dazn.com/en-IE/welcome
   group: sport
@@ -193,7 +193,7 @@
   monthly: 24.99
   yearly: 249.99
   note: 12-month contract, paid monthly or €249.99 upfront. At least 12 pay-per-view events a year included
-  checked: 2026-11-16
+  checked: 2026-12-18
   source: DAZN (prices shown at sign-up)
   url: https://www.dazn.com/en-IE/welcome
   group: sport
