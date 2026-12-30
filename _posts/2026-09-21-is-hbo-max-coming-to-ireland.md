@@ -1,7 +1,7 @@
 ---
-title: "Is HBO Max in Ireland? Plans, Prices and How to Watch"
-excerpt: "HBO Max launched in Ireland in March 2026. The plans and prices, getting it direct or through Sky, NOW or Prime Video, and which devices have the app."
-description: "HBO Max launched in Ireland in March 2026. The plans and prices, getting it direct or through Sky, NOW or Prime Video, and which devices have the app."
+title: "HBO Max Ireland: Prices, Plans and How to Get It"
+excerpt: "Yes, HBO Max is in Ireland. See the monthly price of each plan, check if your Sky or NOW package already includes it, and find out which devices work."
+description: "Yes, HBO Max is in Ireland. See the monthly price of each plan, check if your Sky or NOW package already includes it, and find out which devices work."
 last_updated: 2026-11-05
 last_checked: 2026-11-05
 categories:
