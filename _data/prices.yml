@@ -51,25 +51,28 @@
   plan: Standard with Ads
   monthly: 8.99
   note: New customers often get an introductory price for 6 months
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: Disney+
   url: https://www.disneyplus.com/en-ie
+  evidence: Standard With Ads (€8.99/month or €7.99/month with a 6-month saver plan)
   group: general
 - service: Disney+
   plan: Standard
   monthly: 11.99
   yearly: 119.90
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: Disney+
   url: https://www.disneyplus.com/en-ie
+  evidence: Standard (€11.99/month or €9.99/month with a 6-month saver plan or €119.90/year)
   group: general
 - service: Disney+
   plan: Premium
   monthly: 15.99
   yearly: 159.90
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: Disney+
   url: https://www.disneyplus.com/en-ie
+  evidence: Premium (€15.99/month or €11.99/month with a 6-month saver plan or €159.90/year)
   group: general
 
 - service: Apple TV
@@ -84,67 +87,75 @@
 - service: HBO Max
   plan: Standard with Ads
   monthly: 6.99
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: HBO Max
   url: https://www.hbomax.com/ie/en
+  evidence: Standard With Ads €6.99/month
   group: film-tv
 - service: HBO Max
   plan: Standard
   monthly: 10.99
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: HBO Max
   url: https://www.hbomax.com/ie/en
+  evidence: Standard €10.99/month
   group: film-tv
 - service: HBO Max
   plan: Premium
   monthly: 15.99
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: HBO Max
   url: https://www.hbomax.com/ie/en
+  evidence: Premium €15.99/month
   group: film-tv
 
 - service: Hayu
   plan: Hayu
   monthly: 6.99
   yearly: 61.99
-  checked: 2026-10-21
+  checked: 2027-01-01
   source: Hayu
-  url: https://www.hayu.com
+  url: https://support.hayu.com/hayuArticle?id=kA0WS00000029K90AI
+  evidence: '| Ireland | €6.99 | €33.99 | €61.99 |'
   group: film-tv
 
 - service: NOW
   plan: Entertainment
   monthly: 8.99
   note: Intro offers often available on a 6-month term
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: NOW
   url: https://www.nowtv.com/ie/membership
+  evidence: After the 6-month minimum term, Entertainment Membership auto-renews monthly at €8.99 unless you cancel auto-renewal during the 6-month minimum term.
   group: film-tv
   combinable: true
 - service: NOW
   plan: Entertainment & HBO Max
   monthly: 11.99
   note: Includes HBO Max Basic with Ads
-  checked: 2026-12-18
+  checked: 2027-01-01
   source: NOW
   url: https://www.nowtv.com/ie/membership
+  evidence: After the 6-month minimum term, Entertainment & HBO Max auto-renews monthly at €11.99 unless you cancel auto-renewal during the 6-month minimum term.
   group: film-tv
   combinable: true
 - service: NOW
   plan: Cinema
   monthly: 11.99
-  checked: 2026-10-07
+  checked: 2027-01-01
   source: NOW
-  url: https://www.nowtv.com/ie/membership
+  url: https://www.nowtv.com/ie/membership/watch-movies
+  evidence: You can get a Cinema Membership for €11.99 a month that you can cancel at any time.
   group: film-tv
   combinable: true
 - service: NOW
   plan: Boost add-on
   monthly: 5.00
   note: Adds Full HD 1080p, ad-free on demand and a second stream
-  checked: 2026-10-07
+  checked: 2027-01-01
   source: NOW
-  url: https://www.nowtv.com/ie/membership
+  url: https://www.nowtv.com/ie/membership/experience
+  evidence: Boost will cost €5 per month and Ultra Boost will cost €8 per month.
   group: film-tv
   combinable: true
 
@@ -153,18 +164,20 @@
   monthly: 38.99
   note: 12 Sky Sports channels plus Sky Sports+. Day pass €14.99
   day_pass: 14.99
-  checked: 2026-10-07
+  checked: 2027-01-01
   source: NOW
   url: https://www.nowtv.com/ie/membership/sports/watch-sky-sports
+  evidence: After offer, Sports Membership auto-renews at €38.99 a month unless cancelled.
   group: sport
   combinable: true
 - service: NOW
   plan: Sports Extra
   monthly: 33.99
   note: Premier Sports 1-2 and TNT Sports 1-4 (Ireland only). Day pass €14.99. Sports + Sports Extra together is €27 a month on the 12-month Sports Saver offer
-  checked: 2026-10-07
+  checked: 2027-01-01
   source: NOW
   url: https://www.nowtv.com/ie/membership/sports/watch-sports-extra
+  evidence: After offer, Sports Extra Membership auto-renews to €33.99 a month unless cancelled.
   day_pass: 14.99
   saver_both: 27
   group: sport
