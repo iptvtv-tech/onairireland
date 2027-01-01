@@ -2,247 +2,239 @@
 # Written every Thursday by scripts/generate_sport_week.py (GitHub Action
 # "Weekly Sport Guide"), which opens a pull request for you to check.
 # Leave events empty to show the "coming soon" message.
-week_start: 2026-12-25
-week_end: 2026-12-31
-generated: 2026-12-24
+week_start: 2027-01-01
+week_end: 2027-01-07
+generated: 2026-12-31
 events:
-- date: 2026-12-25
-  time: '17:00'
-  sport: Other
-  event: San Antonio Spurs @ New York Knicks (NBA Christmas Day)
-  competition: NBA
-  watch: Sky Sports Mix (also NOW)
+- date: 2027-01-01
+  time: '12:15'
+  sport: Racing
+  event: Cheltenham, Musselburgh & Windsor
+  competition: New Year's Day racing
+  watch: UTV and Virgin Media One
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-01
+  time: '20:00'
+  sport: Football
+  event: Leeds v Everton
+  competition: Premier League
+  watch: Sky Sports Premier League (also NOW)
   free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
-  time: '07:00'
-  sport: Cricket
-  event: South Africa v England, 2nd Test, Day 1
-  competition: Men's Test series
-  watch: Sky Sports Cricket (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '12:15'
+  sport: GAA
+  event: 2026 All-Ireland SHC Final (repeat)
+  competition: All-Ireland SHC
+  watch: TG4
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
   time: '12:30'
   sport: Football
-  event: Aston Villa v Leeds
+  event: Brighton v Man Utd
   competition: Premier League
   watch: TNT Sports 1 (also NOW Sports Extra)
   free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '12:30'
+  sport: Football
+  event: Dundee v Dundee Utd
+  competition: Scottish Premiership
+  watch: Sky Sports Football (also NOW)
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
   time: '12:45'
   sport: Racing
-  event: Kempton, Aintree & Wetherby
-  competition: Boxing Day racing
-  watch: Virgin Media One (UTV)
+  event: Sandown Park, Ayr & Lingfield Park
+  competition: Racing
+  watch: UTV
   free: true
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
-  time: '13:00'
-  sport: Racing
-  event: Leopardstown Christmas Festival, day 1
-  competition: Leopardstown Christmas Festival
-  watch: RTÉ 2
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '14:00'
+  sport: GAA
+  event: Naomh Pádraig v Milltown
+  competition: All-Ireland Club IFC Semi-finals
+  watch: TG4 YouTube
   free: true
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '14:30'
+  sport: GAA
+  event: Caherlistrane v Iveleary
+  competition: All-Ireland Club IFC Semi-finals
+  watch: TG4 YouTube
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '14:30'
+  sport: GAA
+  event: Ardagh v Canovee
+  competition: All-Ireland Club JFC Semi-finals
+  watch: TG4 YouTube
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '15:00'
+  sport: GAA
+  event: Curraha v Drumhowan
+  competition: All-Ireland Club JFC Semi-finals
+  watch: TG4 YouTube
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '15:00'
+  sport: Rugby
+  event: Sharks v Lions
+  competition: URC
+  watch: TG4
+  free: true
+  source: https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/
+- date: 2027-01-02
   time: '15:00'
   sport: Football
-  event: Tottenham v Bournemouth
+  event: Liverpool v Coventry
   competition: Premier League
   watch: Premier Sports 1 (also NOW Sports Extra)
   free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
-  time: '17:05'
-  sport: GAA
-  event: GAA 2026 – Na Scéalta (review programme)
-  competition: GAA 2026 season review
-  watch: TG4
-  free: true
-  source: https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/
-- date: 2026-12-26
-  time: '17:30'
-  sport: Football
-  event: Hull v Liverpool
-  competition: Premier League
-  watch: Sky Sports Premier League (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
-  time: '17:45'
-  sport: Football
-  event: Kilmarnock v Rangers
-  competition: Scottish Premiership
-  watch: Premier Sports 1 (also NOW Sports Extra)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-26
-  time: '20:00'
-  sport: Football
-  event: Newcastle v Man City
-  competition: Premier League
-  watch: Sky Sports Premier League (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '13:00'
-  sport: Racing
-  event: Leopardstown Christmas Festival, day 2
-  competition: Leopardstown Christmas Festival
-  watch: RTÉ 2
-  free: true
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '14:00'
-  sport: Football
-  event: Coventry v Chelsea
-  competition: Premier League
-  watch: Sky Sports Premier League (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '15:55'
-  sport: GAA
-  event: GAA Cúil na Bliana 2026 (best goals of the year)
-  competition: GAA 2026 season review
-  watch: TG4
-  free: true
-  source: https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/
-- date: 2026-12-27
-  time: '16:30'
-  sport: Football
-  event: Man Utd v Nottingham Forest
-  competition: Premier League
-  watch: Sky Sports Premier League (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '17:30'
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '17:15'
   sport: Rugby
-  event: Ulster v Connacht
-  competition: URC
-  watch: Premier Sports 1 (also NOW Sports Extra)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '19:00'
-  sport: Football
-  event: Crystal Palace v Arsenal
-  competition: Premier League
-  watch: Sky Sports Premier League (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '19:00'
-  sport: Other
-  event: PDC World Darts Championship (evening session)
-  competition: PDC World Darts Championship
-  watch: Sky Sports F1 (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '19:45'
-  sport: Rugby
-  event: Munster v Leinster
+  event: Connacht v Munster
   competition: URC
   watch: TG4 and Premier Sports 1
   free: true
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-27
-  time: '21:25'
-  sport: Other
-  event: San Francisco 49ers @ Kansas City Chiefs
-  competition: NFL
-  watch: Virgin Media Three (also Sky Sports Action)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-28
-  time: '12:40'
-  sport: Racing
-  event: Leopardstown Christmas Festival, day 3
-  competition: Leopardstown Christmas Festival
-  watch: RTÉ 2
-  free: true
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-28
-  time: '14:30'
-  sport: GAA
-  event: Roscommon v Galway, Connacht Senior Football Final (TG4 repeat)
-  competition: Cluichí na Bliana 2026
-  watch: TG4
-  free: true
-  source: https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/
-- date: 2026-12-28
-  time: '20:00'
-  sport: GAA
-  event: GAA – Ré Nua Peile (new Gaelic football documentary premiere)
-  competition: GAA documentary
-  watch: TG4
-  free: true
-  source: https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/
-- date: 2026-12-29
-  time: '13:00'
-  sport: Racing
-  event: Leopardstown Christmas Festival, day 4
-  competition: Leopardstown Christmas Festival
-  watch: RTÉ 2
-  free: true
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-29
-  time: '16:25'
-  sport: GAA
-  event: Galway v Kerry, TG4 All-Ireland Senior Ladies Football Final (TG4 repeat)
-  competition: Cluichí na Bliana 2026
-  watch: TG4
-  free: true
-  source: https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/
-- date: 2026-12-29
-  time: '20:15'
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '17:30'
   sport: Football
-  event: Everton v Man City
+  event: Bournemouth v Aston Villa
   competition: Premier League
   watch: Sky Sports Premier League (also NOW)
   free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-30
-  time: '19:30'
-  sport: Football
-  event: Man Utd v Sunderland
-  competition: Premier League
-  watch: Sky Sports Main Event (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-30
-  time: '19:30'
-  sport: Football
-  event: Fulham v Arsenal
-  competition: Premier League
-  watch: Sky Sports Football (also NOW)
-  free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-30
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
   time: '19:45'
-  sport: Football
-  event: Dundee Utd v Celtic
-  competition: Scottish Premiership
+  sport: Rugby
+  event: Leinster v Ulster
+  competition: URC
   watch: Premier Sports 1 (also NOW Sports Extra)
   free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-30
-  time: '20:15'
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-02
+  time: '20:00'
   sport: Football
-  event: Aston Villa v Liverpool
+  event: Espanyol v Barcelona
+  competition: La Liga
+  watch: Disney+
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-03
+  time: '11:45'
+  sport: GAA
+  event: 2026 Munster U20 Hurling Final (repeat)
+  competition: Munster U20 Hurling
+  watch: TG4
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-03
+  time: '12:00'
+  sport: Football
+  event: Rangers v Celtic
+  competition: Scottish Premiership
+  watch: Sky Sports Football (also NOW)
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-03
+  time: '13:30'
+  sport: GAA
+  event: Salthill-Knocknacarra v Nemo Rangers
+  competition: All-Ireland Club SFC Semi-finals
+  watch: TG4
+  free: true
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-03
+  time: '14:00'
+  sport: Football
+  event: Chelsea v Newcastle
   competition: Premier League
   watch: Sky Sports Premier League (also NOW)
   free: false
-  source: https://www.irishtimes.com/sport/2026/12/21/your-handy-guide-to-sport-on-television-during-the-christmas-period/
-- date: 2026-12-31
-  time: '14:35'
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-03
+  time: '15:30'
   sport: GAA
-  event: Westmeath v Dublin, Leinster Senior Football Final (TG4 repeat)
-  competition: Cluichí na Bliana 2026
+  event: Crossmaglen Rangers v Cuala
+  competition: All-Ireland Club SFC Semi-finals
   watch: TG4
   free: true
-  source: https://www.tg4.ie/en/information/press/press-releases/2026-2/a-feast-of-festive-sport-on-tg4-this-christmas/
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-03
+  time: '16:30'
+  sport: Football
+  event: Man City v Tottenham
+  competition: Premier League
+  watch: Sky Sports Premier League (also NOW)
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-03
+  time: '19:45'
+  sport: Football
+  event: Bologna v Juventus
+  competition: Serie A
+  watch: DAZN
+  free: false
+  source: https://www.legaseriea.it/serie-a/match/bfeee5e5facf42b496bcd9ce386d869d/bologna-vs-juventus
+- date: 2027-01-03
+  time: '21:25'
+  sport: Other
+  event: Lions @ Bears
+  competition: NFL
+  watch: Virgin Media Three and Sky Sports Action
+  free: false
+  source: https://www.irishtimes.com/sport/2026/12/28/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/
+- date: 2027-01-05
+  time: '20:15'
+  sport: Football
+  event: Sunderland v Liverpool
+  competition: Premier League
+  watch: Sky Sports Premier League (also NOW)
+  free: false
+  source: https://www.live-footballontv.com/liverpool-on-tv.html
+- date: 2027-01-06
+  time: '19:30'
+  sport: Football
+  event: Crystal Palace v Chelsea
+  competition: Premier League
+  watch: Sky Sports (also NOW)
+  free: false
+  source: https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released
+- date: 2027-01-06
+  time: '19:45'
+  sport: Football
+  event: Lazio v Inter
+  competition: Serie A
+  watch: DAZN
+  free: false
+  source: https://www.legaseriea.it/serie-a/match/01a7c70fb2944508bb913f93ef304b1c/lazio-vs-inter
+- date: 2027-01-06
+  time: '20:15'
+  sport: Football
+  event: Leeds v Man City
+  competition: Premier League
+  watch: Sky Sports (also NOW)
+  free: false
+  source: https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season
+- date: 2027-01-07
+  time: '20:00'
+  sport: Football
+  event: Man Utd v Newcastle
+  competition: Premier League
+  watch: Sky Sports (also NOW)
+  free: false
+  source: https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released
